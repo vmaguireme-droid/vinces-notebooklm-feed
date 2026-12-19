@@ -1,5 +1,22 @@
 [
   {
+    "title": "Using Microsoft Copilot to Manage Email and Information Across Microsoft 365",
+    "description": "Notebook name: Using Microsoft Copilot to Manage Email and Information Across Microsoft 365\n\nUsing Microsoft Copilot to Manage Email and Information Across Microsoft 365\n\nFocus: Comprehensive practical and architectural guide to using Microsoft Copilot to manage email in Outlook (thread summarization with citations, attachment summaries, natural-language inbox triage, rules, scheduled prompts, iterative drafting and coaching, email-to-meeting scheduling) and information across Microsoft products (Microsoft Teams, OneNote, SharePoint, OneDrive, Microsoft Loop, Copilot Pages, Copilot Workspaces/Notebooks, Copilot Studio Agents, Microsoft Graph grounding, permissions/ACLs, Purview governance, and Copilot Pro vs. Microsoft 365 Copilot Business/Enterprise licensing).",
+    "audio_file": "e346255c-96d7-42e3-a128-4059fbaceb02-orig-nblm-source.mp3",
+    "source_name": "e346255c-96d7-42e3-a128-4059fbaceb02-orig-nblm-source.mp3",
+    "source_sha256": "1763ee207726dc535a64ec3c6cfec5e783a757f4a129f18876962683870bcc50",
+    "converted_to_aac": false,
+    "published": "Sat, 19 Dec 2026 20:48:00 +0000",
+    "guid": "11fdd9b3-ad90-48ab-8c3e-49c52be744d9",
+    "duration": "1:00:13",
+    "draft": false,
+    "notebookId": "6c850219-a61d-4b1f-b94d-7c8fc453f8fe",
+    "notebookTitle": "Using Microsoft Copilot to Manage Email and Information Across Microsoft 365",
+    "artifactType": "audio_overview",
+    "variant": "Deep Dive",
+    "publicReviewStatus": "Owner reviewed"
+  },
+  {
     "title": "Setting up Iphone Profiles",
     "description": "Notebook name: Setting up Iphone Profiles\n\nSetting up Iphone Profiles\n\nFocus: Setting up a profile that is completely silent - no notifications, no dings no sound at all. Setting up an IPhone profile that only rings or messages me if my wife or one of. my children calls. How to stop spam calls.",
     "audio_file": "08278bfd-029a-4f65-8868-ba648ec13027-orig-nblm-source.mp3",

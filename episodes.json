@@ -1,5 +1,22 @@
 [
   {
+    "title": "Setting up Iphone Profiles",
+    "description": "Notebook name: Setting up Iphone Profiles\n\nSetting up Iphone Profiles\n\nFocus: Setting up a profile that is completely silent - no notifications, no dings no sound at all. Setting up an IPhone profile that only rings or messages me if my wife or one of. my children calls. How to stop spam calls.",
+    "audio_file": "08278bfd-029a-4f65-8868-ba648ec13027-orig-nblm-source.mp3",
+    "source_name": "08278bfd-029a-4f65-8868-ba648ec13027-orig-nblm-source.mp3",
+    "source_sha256": "ab860060ff8955fa750ef01c6083f4ce9750e3a47f51cb44bb43b45ed392ccb6",
+    "converted_to_aac": false,
+    "published": "Sat, 19 Dec 2026 02:09:01 +0000",
+    "guid": "7be80b37-2427-433d-becc-f4f3f579a212",
+    "duration": "0:18:40",
+    "draft": false,
+    "notebookId": "5e7e3e3c-0e37-4b08-8a7a-982a5c6e183d",
+    "notebookTitle": "Setting up Iphone Profiles",
+    "artifactType": "audio_overview",
+    "variant": "Deep Dive",
+    "publicReviewStatus": "Owner reviewed"
+  },
+  {
     "title": "Niap Certification In The Us Government History Requirements Timelines And 2027 Pqc Status",
     "description": "Niap Certification In The Us Government History Requirements Timelines And 2027 Pqc Status",
     "audio_file": "niap-certification-in-the-us-government-history-requirements-timelines-and-2027-pqc-status.m4a",
@@ -10,6 +27,10 @@
     "guid": "4602791a-63d5-48eb-9e9c-b445f756a393",
     "duration": "0:10:02",
     "draft": false,
+    "notebookId": "74f19825-fd8e-498d-a02d-b38770c84665",
+    "notebookTitle": "NIAP Certification in the U.S. Government: History, Requirements, Timelines & Current Status",
+    "libraryColumn": "Technology",
+    "libraryGroup": "Networking & Cybersecurity",
     "publicReviewStatus": "Owner reviewed"
   },
   {

@@ -1,5 +1,22 @@
 [
   {
+    "title": "Emergency home electrical power alternatives",
+    "description": "Notebook name: Emergency home electrical power alternatives\n\nEmergency home electrical power alternatives\n\nFocus: Traditional alternative electrical power sources include portable gas or diesel generators or fixed propane or natural gas generators. Tradeoffs for these are well documented. With the emergence of home battery system technologies that optionally include solar, wind, or water power generation, the landscape is changing. The industry seems to be moving to standard wiring and connector designs enabling home installation. How do the competing battery chemistries compare with each other and the legacy systems? Are the supply chains and support infrastructure for these systems ready? How should these be sized? When does it make sense to add solar, wind, or water power?",
+    "audio_file": "7615a758-36c8-4174-a4d4-9e72bfef0a9c-orig-nblm-source.mp3",
+    "source_name": "7615a758-36c8-4174-a4d4-9e72bfef0a9c-orig-nblm-source.mp3",
+    "source_sha256": "6f2885a314d50fdc88fdd83f44eeeb2c1ba5359ad3683f5568fdcf12b3181169",
+    "converted_to_aac": false,
+    "published": "Thu, 24 Dec 2026 03:06:40 +0000",
+    "guid": "6d1f7655-f861-4ec2-8c5b-c81f6468dd4f",
+    "duration": "0:57:59",
+    "draft": false,
+    "notebookId": "4ed250a1-004b-491e-bfd0-119af9619aaa",
+    "notebookTitle": "Emergency home electrical power alternatives",
+    "artifactType": "audio_overview",
+    "variant": "Deep Dive",
+    "publicReviewStatus": "Owner reviewed"
+  },
+  {
     "title": "Using Microsoft Copilot to Manage Email and Information Across Microsoft 365",
     "description": "Notebook name: Using Microsoft Copilot to Manage Email and Information Across Microsoft 365\n\nUsing Microsoft Copilot to Manage Email and Information Across Microsoft 365\n\nFocus: Comprehensive practical and architectural guide to using Microsoft Copilot to manage email in Outlook (thread summarization with citations, attachment summaries, natural-language inbox triage, rules, scheduled prompts, iterative drafting and coaching, email-to-meeting scheduling) and information across Microsoft products (Microsoft Teams, OneNote, SharePoint, OneDrive, Microsoft Loop, Copilot Pages, Copilot Workspaces/Notebooks, Copilot Studio Agents, Microsoft Graph grounding, permissions/ACLs, Purview governance, and Copilot Pro vs. Microsoft 365 Copilot Business/Enterprise licensing).",
     "audio_file": "e346255c-96d7-42e3-a128-4059fbaceb02-orig-nblm-source.mp3",

@@ -1,6 +1,23 @@
 [
   {
     "title": "Emergency home electrical power alternatives",
+    "description": "Notebook name: Emergency home electrical power alternatives\n\nEmergency home electrical power alternatives",
+    "audio_file": "20261223-214606-notebook-name-emergency-home-electrical-power-alternatives-emergency-h-e33ae7-orig-nblm-source.mp3",
+    "source_name": "20261223-214606-notebook-name-emergency-home-electrical-power-alternatives-emergency-h-e33ae7-orig-nblm-source.mp3",
+    "source_sha256": "7ba3cbf014dd09cd26d60e2ebea13c8fbcdfad229071e2856871612ef2af0532",
+    "converted_to_aac": false,
+    "published": "Thu, 24 Dec 2026 03:08:47 +0000",
+    "guid": "cfc8d851-867d-4bb7-baea-8705600029c3",
+    "duration": "1:00:08",
+    "draft": false,
+    "notebookId": "987f56ed-afc3-4461-b247-a0136bdfca4a",
+    "notebookTitle": "Emergency home electrical power alternatives",
+    "artifactType": "audio_overview",
+    "variant": "Deep Dive",
+    "publicReviewStatus": "Owner reviewed"
+  },
+  {
+    "title": "Emergency home electrical power alternatives",
     "description": "Notebook name: Emergency home electrical power alternatives\n\nEmergency home electrical power alternatives\n\nFocus: Traditional alternative electrical power sources include portable gas or diesel generators or fixed propane or natural gas generators. Tradeoffs for these are well documented. With the emergence of home battery system technologies that optionally include solar, wind, or water power generation, the landscape is changing. The industry seems to be moving to standard wiring and connector designs enabling home installation. How do the competing battery chemistries compare with each other and the legacy systems? Are the supply chains and support infrastructure for these systems ready? How should these be sized? When does it make sense to add solar, wind, or water power?",
     "audio_file": "7615a758-36c8-4174-a4d4-9e72bfef0a9c-orig-nblm-source.mp3",
     "source_name": "7615a758-36c8-4174-a4d4-9e72bfef0a9c-orig-nblm-source.mp3",
@@ -14,6 +31,8 @@
     "notebookTitle": "Emergency home electrical power alternatives",
     "artifactType": "audio_overview",
     "variant": "Deep Dive",
+    "libraryColumn": "Other Stuff",
+    "libraryGroup": "General Interest",
     "publicReviewStatus": "Owner reviewed"
   },
   {
